@@ -21,6 +21,6 @@ spring:
 
 info:
   app:
-    name: "Food Service - Development"
+    name: "Food Service - Development using rabbit mq"
     description: "this is food service running in dev environment"
     version: "1.0.0"
