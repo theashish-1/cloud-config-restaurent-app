@@ -22,5 +22,5 @@ spring:
 info:
   app:
     name: "Food Service - Production rabbit mq version"
-    description: "this is food service running in production environment"
+    description: "this is food service running in production environment rabbit mq eanbled"
     version: "1.0.0"
